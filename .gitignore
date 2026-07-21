@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output
+app/generated_docs/
+*.docx
+~$*
+
+# Environment/secrets
+.env
+
+# IDE
+.vscode/
+.idea/
