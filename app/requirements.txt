@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+python-docx
+groq
+google-generativeai
+requests
+httpx
+pytest
